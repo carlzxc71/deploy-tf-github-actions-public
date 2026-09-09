@@ -41,7 +41,7 @@ These names match the OIDC subject claims the bootstrap script will federate aga
 ### 3. Run the bootstrap script
 
 ```bash
-GITHUB_REPO=<your-gh-user>/<your-fork> ./scripts/create-tf-backend.sh
+GITHUB_REPO=mehmetnuricetin/deploy-tf-github-actions-public./scripts/create-tf-backend.sh
 ```
 
 Optional overrides (all have defaults):
