@@ -23,9 +23,9 @@ jobs:
       - name: Azure Login
         uses: azure/login@v2
         with:
-          client-id: (update this)
-          tenant-id: (update this)
-          subscription-id: (update this)
+          client-id: ${{ vars.AZURE_CLIENT_ID }}
+          tenant-id: ${{ vars.AZURE_TENANT_ID }}
+          subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
 
       - name: Terraform Init
         shell: bash
@@ -34,7 +34,7 @@ jobs:
         run: |
           terraform init \
             -backend-config="resource_group_name=tfstate-rg" \
-            -backend-config="storage_account_name=(update this)" \
+            -backend-config="storage_account_name=tfstate3147529080" \
             -backend-config="container_name=tfstate" \
             -backend-config="key=terraform.tfstate"
 
